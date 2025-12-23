@@ -33,17 +33,21 @@ ai_knowledge_base/
 ├── app.py                  # Streamlit UI
 ├── database/
 │   └── setup_mongo.py      # MongoDB setup & seed
+│
 ├── documents/
 │   └── leave_policy.pdf    # HR policy documents
+│
 ├── utils/
 │   ├── rag_agent.py        # PDF RAG engine
-│   ├── mongo_agent.py      # MongoDB query engine
+│   ├── mongo_agent.py     # MongoDB query engine
 │   ├── hybrid_agent.py    # Query orchestration
 │   └── llm_client.py      # LLM integration
-├── embeddings/             # Vector store (runtime)
+│
+├── embeddings/             # Vector store (generated at runtime)
 ├── .env                    # Environment variables
-├── requirements.txt
-└── README.md
+├── requirements.txt        # Python dependencies
+└── README.md               # Project documentation
+
 
 ⚠️ Notes
 
@@ -83,6 +87,7 @@ streamlit run app.py
 3) 🐳 Docker deployment  
 4) 📊 Audit logs & monitoring  
 5) ☁️ Cloud deployment (AWS / GCP)  
+
 
 
 
