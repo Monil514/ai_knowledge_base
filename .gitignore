@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+# Virtual Environment
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Vector DB / embeddings
+*.pkl
+*.faiss
+*.index
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
