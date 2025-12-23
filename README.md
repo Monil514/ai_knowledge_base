@@ -15,23 +15,6 @@ powered by Retrieval-Augmented Generation (RAG) and Large Language Models (LLMs)
 8)📦 Clean, production-ready project structure
 
 
-🏗️ System Architecture
-User (Streamlit UI)
-        |
-        v
-Hybrid Agent (Decision Logic)
-   ├── RAG Agent (PDF Policies)
-   │      └── Embeddings + Vector Search
-   │
-   └── MongoDB Agent (HR Data)
-          └── Leave / Employee Queries
-        |
-        v
-LLM (Groq / OpenAI)
-        |
-        v
-Final Grounded Response
-
 🧩 Tech Stack
 Layer	Technology
 Language	Python 3.8+
@@ -102,6 +85,7 @@ streamlit run app.py
 4)📊 Logging & monitoring
 
 5)☁️ Cloud deployment (AWS / GCP)
+
 
 
 
