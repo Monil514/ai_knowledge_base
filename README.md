@@ -26,8 +26,9 @@ Embeddings      : Sentence Transformers
 PDF Parsing     : PyPDF  
 Version Control : Git & GitHub  
 
-📁 Project Structure
+## 📁 Project Structure
 
+```bash
 ai_knowledge_base/
 │
 ├── app.py                  # Streamlit UI
@@ -47,6 +48,8 @@ ai_knowledge_base/
 ├── .env                    # Environment variables
 ├── requirements.txt        # Python dependencies
 └── README.md               # Project documentation
+```
+
 
 
 ⚠️ Notes
@@ -87,6 +90,7 @@ streamlit run app.py
 3) 🐳 Docker deployment  
 4) 📊 Audit logs & monitoring  
 5) ☁️ Cloud deployment (AWS / GCP)  
+
 
 
 
